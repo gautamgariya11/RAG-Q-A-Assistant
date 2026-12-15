@@ -8,3 +8,10 @@ faiss-cpu
 chromadb
 langchain-groq
 python-dotenv
+streamlit>=1.40
+
+langchain-text-splitters
+
+pypdf
+
+numpy
