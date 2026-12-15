@@ -1,0 +1,15 @@
+machine learning introduction
+
+    machine learning is a subset of artificial intelligence that focuses on the development of algorithms and statistical models
+    that enable computers to perform tasks without explicit programming. It involves the use of data to train models, allowing them
+    to make predictions or decisions based on patterns and relationships within the data.
+
+    key aspects :
+    - supervised learning
+    - unsupervised learning
+    - reinforcement learning
+
+    machine learning is widely used in various applications, including image recognition, natural language processing, recommendation systems,
+    and autonomous vehicles. Its ability to adapt and improve from experience makes it a powerful tool for solving complex problems.
+
+    

@@ -1,0 +1,18 @@
+python programming introduction
+
+    python is a high-level, interpreted programming language known for its simplicity and readability.
+    It supports multiple programming paradigms, including procedural, object-oriented, and functional programming. 
+    Python's extensive standard library and vibrant ecosystem of third-party packages make it a versatile choice 
+    for a wide range of applications, from web development to data science and artificial intelligence.
+
+    key features :
+    - Easy-to-read syntax
+    - Dynamic typing
+    - Extensive standard library
+    - Cross-platform compatibility
+    - Strong community support
+
+    python is widely used in various domains, including web development, data analysis, machine learning,
+    scientific computing, automation, and more. Its simplicity and versatility have contributed to its popularity.
+
+    
